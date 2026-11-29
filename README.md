@@ -1,0 +1,2 @@
+# Sevgi
+Yaxwi juda zur
